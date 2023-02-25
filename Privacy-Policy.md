@@ -12,7 +12,7 @@ There are no ads in the game, therefore there is no possibility that your data w
 The game is made especially for children and does not contain elements that can affect children emotionally or in any other negative way. 
 
 ### Security: 
-Since we do not collect personal data, any personal information is safe. 
+Since we do not collect personal data, any personal information is safe. We do not directly receive any information when you use the application. The only information we receive is information about the country, the Android version and the phone brand used, which are made available to us by Google Play and which are also anonymous. Other information received can be your reviews, which are always public. The application information is collected in a file in xStefanR0.SunsetFarm that can only exist on your device and has no connection with any storage on the Internet.
 
 ### I don't agree with the policy: 
 If you do not agree with our policy, you can uninstall the game at any time and any connection with your device will disappear. 
