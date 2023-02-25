@@ -1,6 +1,6 @@
-# Privacy Policy for Sunset Farm 
+# Privacy Policy 
 ## Last updated: 25 february 2023  
-
+## This privacy policy allows access to games published by xStefanR0.
 
 ### Personal data: 
 The game does not collect your personal information, such as first name and last name, addresses, email addresses, agenda, or other private and personal things. We collects information about the device such as its model, android version, country name, etc.. The game has access to your storage to be able to save and return to the same place without losing anything. He does not have access to photos or other personal elements, but only to his save location (xStefanR0.SunetFarm).
