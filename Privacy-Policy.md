@@ -1,5 +1,5 @@
-Privacy Policy for Sunset Farm 
-Last updated: 25 february 2023  
+# Privacy Policy for Sunset Farm 
+## Last updated: 25 february 2023  
 
 
 Personal data: 
