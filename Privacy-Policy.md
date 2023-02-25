@@ -3,7 +3,7 @@
 
 
 ### Personal data: 
-The game does not collect your personal information, such as first name and last name, addresses, email addresses, agenda, or other private and personal things. We collects information about the device such as its model, android version. The game has access to your storage to be able to save and return to the same place without losing anything. He does not have access to photos or other personal elements, but only to his save location (xStefanR0.SunetFarm). We also receive information about the country of origin through google play, and that any information remains confidential. 
+The game does not collect your personal information, such as first name and last name, addresses, email addresses, agenda, or other private and personal things. We collects information about the device such as its model, android version, country name, etc.. The game has access to your storage to be able to save and return to the same place without losing anything. He does not have access to photos or other personal elements, but only to his save location (xStefanR0.SunetFarm).
 
 ### ADS: 
 There are no ads in the game, therefore there is no possibility that your data will be sent to ad companies. And there are no links or any other type of promotion. 
